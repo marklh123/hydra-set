@@ -1,0 +1,1 @@
+hydra_surface_water_10_stations_2026_5min_readings.csv filter=lfs diff=lfs merge=lfs -text
